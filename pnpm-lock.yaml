@@ -79,7 +79,7 @@ importers:
         version: 4.18.1(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@10.15.0(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-n:
         specifier: ^18.0.0
-        version: 18.5.0(eslint@10.15.0(supports-color@8.1.1))(typescript@5.9.3)
+        version: 18.6.0(eslint@10.15.0(supports-color@8.1.1))(typescript@5.9.3)
       events:
         specifier: ^3.3.0
         version: 3.3.0
@@ -834,8 +834,8 @@ packages:
       eslint-import-resolver-node:
         optional: true
 
-  eslint-plugin-n@18.5.0:
-    resolution: {integrity: sha512-M7uF6MTN/An+AXqvyIbXq7npJIZOkd5eKo8iMMvWrcDVNyZVdA6TF2lw01aKQfCEidRfpnR78GhAjZorlXNHiw==}
+  eslint-plugin-n@18.6.0:
+    resolution: {integrity: sha512-/UcgYfzZhQ6E/b/j4B9gMt6PotgTrF9lT/qMYnPzXYax5UR127J60I1BoF1R1Oa0Kq7LGhY0JUEm93JucJIbWA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: '>=8.57.1'
@@ -2386,7 +2386,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-n@18.5.0(eslint@10.15.0(supports-color@8.1.1))(typescript@5.9.3):
+  eslint-plugin-n@18.6.0(eslint@10.15.0(supports-color@8.1.1))(typescript@5.9.3):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(supports-color@8.1.1))
       enhanced-resolve: 5.27.0
