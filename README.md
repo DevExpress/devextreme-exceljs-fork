@@ -2800,7 +2800,7 @@ If any splice operation affects a merged cell, the merge group will not be moved
 
 ## Software Bill of Materials (SBOM)
 
-[Download the SBOM file for this package](https://sbom.devexpress.com/npm/devextreme-exceljs-fork/6.0.0)
+[Download the SBOM file for this package](https://sbom.devexpress.com/npm/devextreme-exceljs-fork/6.0.1)
 
 Refer to the following help topic for additional information: [Software Bill of Materials (SBOM) for DevExpress .NET assemblies/NuGet packages, JavaScript, VCL and other redistributable artifacts](https://www.devexpress.com/go/DevExpress_Security_SBOM.aspx).
 
