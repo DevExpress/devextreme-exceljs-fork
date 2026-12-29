@@ -45,6 +45,9 @@ jobs:
       - name: Build package
         run: pnpm run build
 
+      - name: Add SBOM link to README
+        uses: DevExpress/github-actions/add-sbom-readme-links@release
+
       - name: Pack package
         run: |
           package_tgz=$(pnpm pack --json | jq -er 'if type=="array" then .[0].filename else .filename end')
